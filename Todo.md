@@ -1,3 +1,8 @@
-* Composter och PSR-4 anpassning
+# Kod
+* Ny filtstruktur med Composer enligt PSR-4
 * Omskrivning för bättre struktur och mer utökad API.
-* Dokumentation hur Swedbanks API fungerar, någon sorts flödeschema
+
+# Dokumentation
+* Beskrivning av hur wrappen är tänkt att fungera
+* Hur Swedbanks API fungerar med bla. flödesschema
+* Hur man själv kan avlyssna Swedbanks API
