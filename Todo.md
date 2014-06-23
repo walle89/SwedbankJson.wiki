@@ -3,10 +3,10 @@
 * Hur Swedbanks API fungerar med bla. flödesschema.
 * Hur man själv kan avlyssna Swedbanks API med hjälp av Charels.
 
-# Kod
+### Kod
 * Övriga API:n som appen har att erbjuda
 
-# Avklarade
+### Avklarade
 
 * Composter och PSR-4 anpassning 
 * Omskrivning för bättre struktur och mer utökad API. 
