@@ -1,3 +1,4 @@
+### Dokumentation
 * Kodexempel på hur man ändrar profil (ex. flera företag på ett konto)
 * Beskrivning av hur wrappen är tänkt att fungera.
 * Hur Swedbanks API fungerar med bla. flödesschema.
