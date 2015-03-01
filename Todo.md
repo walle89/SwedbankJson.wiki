@@ -8,10 +8,10 @@
 Öppna upp tillgång till följande:
 * Flytta pengar mellan egna konton
 * Stöd för utgiftskollen
-* Få tillgång till baseinfo
 
 ### Avklarade
 
+* Få tillgång till baseinfo
 * Kodexempel på hur man ändrar profil (ex. flera företag på ett konto)
 * Omskrivning för bättre struktur och mer utökad API. 
 * Composter och PSR-4 anpassning 
